@@ -1,0 +1,7 @@
+{
+  "name": "VogueAI Studio",
+  "description": "A professional AI-powered fashion generator that blends model references with clothing items to create high-quality catalog photography.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
